@@ -13,7 +13,7 @@ load_dotenv()
 
 # Configure Weave endpoint and authentication
 WANDB_BASE_URL = "https://trace.wandb.ai"
-PROJECT_ID = "wandb/hydpy-agent-test"  # e.g., "myteam/myproject"
+PROJECT_ID = "abhirami-ganji59-dbs-bank/hydpy-agent-test"  # e.g., "myteam/myproject"
 OTEL_EXPORTER_OTLP_ENDPOINT = f"{WANDB_BASE_URL}/otel/v1/traces"
 
 # Set up authentication
